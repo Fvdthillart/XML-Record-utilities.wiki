@@ -17,8 +17,8 @@ This project provides the following utilities:
 * *AnonymizeCSV.exe* - Anonymizes CSVfiles based on a file with anonymization rules
 
 ## Prerequisites
-* [url:Sandcastle Help file builder|https://github.com/EWSoftware/SHFB] for building the XMLUtilsDocumentation solution
-* [url:Microsoft XML diff and patch tool (xmldiffpatch.exe) |https://www.microsoft.com/en-us/download/details.aspx?id=24313] for running the utilities
+* [Sandcastle Help file builder](https://github.com/EWSoftware/SHFB) for building the XMLUtilsDocumentation solution
+* [Microsoft XML diff and patch tool (xmldiffpatch.exe)](https://www.microsoft.com/en-us/download/details.aspx?id=24313) for running the utilities
 # History
 This project originated from a commercial project where some of the development time was on the project budget and the rest was done in private time.
 It turned out that the solutions were so generic that they could easily be applied outside the project context and to solve any ownership issues, it was decided to make it open source and available to everyone.  This way the original project can benefit from any improvements and hopefully other people can benefit from it as well.
