@@ -1,7 +1,7 @@
 **Under construction**
 
 
-Click on this [file:link|XMLUtilsDocumentation.chm] for the help file. 
+Click on this [file:link](XMLUtilsDocumentation.chm) for the help file. 
 _You'll have to unblock it in explorer in the file properties._
 
 ! Summary
