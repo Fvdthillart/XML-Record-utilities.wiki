@@ -41,4 +41,4 @@ Helpfile contains the help file in 3 formats:
 * *Microsoft Help Viewer 2.1* - _XMLUtilsDocumentation.msha_ . This file can be added to the visual studio help by clicking on 'Add or remove content...' in the help menu of visual studio
 * *HTML* - _index.html_ HTML version
 
-All help files were build with [url:Sandcastle Help file builder](https://github.com/EWSoftware/SHFB). 
+All help files were build with [Sandcastle Help file builder](https://github.com/EWSoftware/SHFB). 
