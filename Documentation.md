@@ -14,22 +14,22 @@ An XMLRecord is the term used for describing the XML subtrees of the repeating e
 
 In the example above each summary subtree is identified by the ID element.
 
-*Processing*
+## Processing 
 
 An XMLReader instance is used to process the original large XML file. The XMLReader instance reads the file node by node and doesn't try to load it in memory. When the node is an element with the name that's specified as the containertag (summary in the example above), it loads the subtree in memory in an XMLDocument object and extracts all the values of the elements identified by the identifying tags string array and stores the extracted values as a string array with the XML subtree in an XMLRecord instance.
 
 Thus the algoritm still capitalizes on the speed of in memory XML processing of the XML Document class while using the resource efficiency of the XML reader class to keep its resource hunger to a minimum.
 
-*Products*
-+command line utilities+
+## Products
+### command line utilities
 * ExtractXMLrecords.exe
 * CompareXMLRecords.exe
 * AnonymizeXML.exe
 * AnonymizeCSV.exe
-+DLL+
+### DLL
 * Anonymization.dll
 * XMLRecords.dll
-+Helpfile+
+### Helpfile
 * [file:XMLUtilsDocumentation.chm|XMLUtilsDocumentation.chm]/.msha
 
 and the prerequisite file:
