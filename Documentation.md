@@ -4,7 +4,7 @@
 Click on this [file:link](XMLUtilsDocumentation.chm) for the help file. 
 _You'll have to unblock it in explorer in the file properties._
 
-! Summary
+# Summary
 
 The XML Record utilities project encompasses all the utilities that were developed to deal with large XML files that have one defining characteristic: They consist of a collection of the same child element directly under the root element. A child element and its subtree, identified uniquely by a combination of elements in the subtree, define an XML Record.
 
@@ -33,7 +33,8 @@ Thus the algoritm still capitalizes on the speed of in memory XML processing of 
 * [file:XMLUtilsDocumentation.chm|XMLUtilsDocumentation.chm]/.msha
 
 and the prerequisite file:
-* [Microsoft XML diff and patch tool (xmldiffpatch.exe)](https://www.microsoft.com/en-us/download/details.aspx?id=24313)
+[Microsoft XML diff and patch tool (xmldiffpatch.exe)](https://www.microsoft.com/en-us/download/details.aspx?id=24313)
+
 ---- 
 Helpfile contains the help file in 3 formats:
 * *HTML Help* - _XMLUtilsDocumentation.chm_ . After download, rightclick on the file  , choose properties and click on unblock so you can actually use it
